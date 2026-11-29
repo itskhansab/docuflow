@@ -2,6 +2,7 @@ import { BrowserRouter, Navigate, Route, Routes } from 'react-router-dom'
 import { ThemeProvider } from './lib/theme'
 import { SearchProvider } from './components/SearchProvider'
 import { Layout, ScrollToHash } from './components/layout/Layout'
+import { CanonicalUrl } from './components/seo/CanonicalUrl'
 import Home from './pages/Home'
 import ToolPage from './pages/ToolPage'
 import PrivacyPage from './pages/PrivacyPage'
@@ -17,6 +18,7 @@ export function App() {
       <BrowserRouter>
         <SearchProvider>
           <ScrollToHash />
+          <CanonicalUrl />
           <Layout>
             <Routes>
               <Route path="/" element={<Home />} />
