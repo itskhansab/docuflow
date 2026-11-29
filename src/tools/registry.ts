@@ -1,0 +1,37 @@
+import { lazy, type ComponentType, type LazyExoticComponent } from 'react'
+
+export type ToolComponent = LazyExoticComponent<ComponentType>
+
+export const toolRegistry: Record<string, ToolComponent> = {
+  'merge-pdf': lazy(() => import('./pdf/MergePdf')),
+  'split-pdf': lazy(() => import('./pdf/SplitPdf')),
+  'compress-pdf': lazy(() => import('./pdf/CompressPdf')),
+  'rotate-pdf': lazy(() => import('./pdf/RotatePdf')),
+  'delete-pdf-pages': lazy(() => import('./pdf/DeletePdfPages')),
+  'extract-pdf-pages': lazy(() => import('./pdf/ExtractPdfPages')),
+  'protect-pdf': lazy(() => import('./pdf/ProtectPdf')),
+  'unlock-pdf': lazy(() => import('./pdf/UnlockPdf')),
+  'pdf-to-word': lazy(() => import('./pdf/PdfToWord')),
+  'pdf-to-images': lazy(() => import('./pdf/PdfToImages')),
+  'images-to-pdf': lazy(() => import('./pdf/ImagesToPdf')),
+  'word-to-pdf': lazy(() => import('./pdf/WordToPdf')),
+  'image-compressor': lazy(() => import('./image/ImageCompressor')),
+  'image-resizer': lazy(() => import('./image/ImageResizer')),
+  'image-converter': lazy(() => import('./image/ImageConverter')),
+  'jpg-to-png': lazy(() => import('./image/JpgToPng')),
+  'png-to-jpg': lazy(() => import('./image/PngToJpg')),
+  'webp-converter': lazy(() => import('./image/WebpConverter')),
+  'image-cropper': lazy(() => import('./image/ImageCropper')),
+  'image-rotator': lazy(() => import('./image/ImageRotator')),
+  'text-extractor': lazy(() => import('./document/TextExtractor')),
+  'page-counter': lazy(() => import('./document/PageCounter')),
+  'text-comparison': lazy(() => import('./document/TextComparison')),
+  'file-info': lazy(() => import('./document/FileInfo')),
+  'qr-code-generator': lazy(() => import('./productivity/QrCodeGenerator')),
+  'barcode-generator': lazy(() => import('./productivity/BarcodeGenerator')),
+  'word-counter': lazy(() => import('./productivity/WordCounter')),
+  'character-counter': lazy(() => import('./productivity/CharacterCounter')),
+  'text-case-converter': lazy(() => import('./productivity/TextCaseConverter')),
+  'json-formatter': lazy(() => import('./productivity/JsonFormatter')),
+  'csv-viewer': lazy(() => import('./productivity/CsvViewer')),
+}

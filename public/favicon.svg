@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="DocuFlow">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="512" y2="512" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#141630"/>
+      <stop offset="1" stop-color="#0a0c16"/>
+    </linearGradient>
+    <linearGradient id="doc" x1="140" y1="90" x2="370" y2="430" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#a69bff"/>
+      <stop offset="0.5" stop-color="#6c5ce7"/>
+      <stop offset="1" stop-color="#38bdf8"/>
+    </linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="14" stdDeviation="18" flood-color="#6c5ce7" flood-opacity="0.45"/>
+    </filter>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <rect x="24" y="24" width="464" height="464" rx="96" fill="none" stroke="#ffffff" stroke-opacity="0.08" stroke-width="2"/>
+  <g filter="url(#shadow)">
+    <path d="M180 112h96l72 72v184a34 34 0 0 1-34 34h-134a34 34 0 0 1-34-34V146a34 34 0 0 1 34-34Z" fill="url(#doc)"/>
+    <path d="M276 112v52a20 20 0 0 0 20 20h52" fill="none" stroke="#ffffff" stroke-opacity="0.8" stroke-width="10" stroke-linejoin="round"/>
+    <path d="M162 280c36-40 74 32 112-2 38-34 64 30 94 2" fill="none" stroke="#ffffff" stroke-width="20" stroke-linecap="round"/>
+  </g>
+  <circle cx="344" cy="368" r="58" fill="#0b0d17" stroke="#ffffff" stroke-width="12"/>
+  <path d="m322 368 15 15 28-31" fill="none" stroke="#ffffff" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

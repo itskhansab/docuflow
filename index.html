@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#0b0d17" />
+    <meta
+      name="description"
+      content="DocuFlow is a free, private, all-in-one document toolkit. Merge, split and compress PDFs, edit images, convert documents and more — right in your browser."
+    />
+    <meta property="og:title" content="DocuFlow — Every Document Tool. One Free Platform." />
+    <meta
+      property="og:description"
+      content="31 genuinely useful document tools that run in your browser. Free forever, no account, no uploads."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="color-scheme" content="light dark" />
+    <title>DocuFlow — Every Document Tool. One Free Platform.</title>
+    <script>
+      try {
+        const theme = localStorage.getItem('docuflow-theme')
+        const dark = theme === 'dark' || (!theme && matchMedia('(prefers-color-scheme: dark)').matches)
+        if (dark) document.documentElement.classList.add('dark')
+      } catch {}
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
