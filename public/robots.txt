@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://docuflow-two-navy.vercel.app/sitemap.xml
